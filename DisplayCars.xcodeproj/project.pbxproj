@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		099916922E6B5B6D00718415 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 099916732E6B5B6A00718415 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0999167A2E6B5B6A00718415;
+			remoteInfo = DisplayCars;
+		};
+		0999169C2E6B5B6E00718415 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 099916732E6B5B6A00718415 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0999167A2E6B5B6A00718415;
+			remoteInfo = DisplayCars;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0999167B2E6B5B6A00718415 /* DisplayCars.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DisplayCars.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		099916912E6B5B6D00718415 /* DisplayCarsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DisplayCarsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0999169B2E6B5B6E00718415 /* DisplayCarsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DisplayCarsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		099916A32E6B5B6E00718415 /* Exceptions for "DisplayCars" folder in "DisplayCars" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 0999167A2E6B5B6A00718415 /* DisplayCars */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		0999167D2E6B5B6A00718415 /* DisplayCars */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				099916A32E6B5B6E00718415 /* Exceptions for "DisplayCars" folder in "DisplayCars" target */,
+			);
+			path = DisplayCars;
+			sourceTree = "<group>";
+		};
+		099916942E6B5B6E00718415 /* DisplayCarsTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DisplayCarsTests;
+			sourceTree = "<group>";
+		};
+		0999169E2E6B5B6E00718415 /* DisplayCarsUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DisplayCarsUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		099916782E6B5B6A00718415 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0999168E2E6B5B6D00718415 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		099916982E6B5B6E00718415 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		099916722E6B5B6900718415 = {
+			isa = PBXGroup;
+			children = (
+				0999167D2E6B5B6A00718415 /* DisplayCars */,
+				099916942E6B5B6E00718415 /* DisplayCarsTests */,
+				0999169E2E6B5B6E00718415 /* DisplayCarsUITests */,
+				0999167C2E6B5B6A00718415 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0999167C2E6B5B6A00718415 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0999167B2E6B5B6A00718415 /* DisplayCars.app */,
+				099916912E6B5B6D00718415 /* DisplayCarsTests.xctest */,
+				0999169B2E6B5B6E00718415 /* DisplayCarsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0999167A2E6B5B6A00718415 /* DisplayCars */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 099916A42E6B5B6E00718415 /* Build configuration list for PBXNativeTarget "DisplayCars" */;
+			buildPhases = (
+				099916772E6B5B6A00718415 /* Sources */,
+				099916782E6B5B6A00718415 /* Frameworks */,
+				099916792E6B5B6A00718415 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				0999167D2E6B5B6A00718415 /* DisplayCars */,
+			);
+			name = DisplayCars;
+			packageProductDependencies = (
+			);
+			productName = DisplayCars;
+			productReference = 0999167B2E6B5B6A00718415 /* DisplayCars.app */;
+			productType = "com.apple.product-type.application";
+		};
+		099916902E6B5B6D00718415 /* DisplayCarsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 099916A92E6B5B6E00718415 /* Build configuration list for PBXNativeTarget "DisplayCarsTests" */;
+			buildPhases = (
+				0999168D2E6B5B6D00718415 /* Sources */,
+				0999168E2E6B5B6D00718415 /* Frameworks */,
+				0999168F2E6B5B6D00718415 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				099916932E6B5B6D00718415 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				099916942E6B5B6E00718415 /* DisplayCarsTests */,
+			);
+			name = DisplayCarsTests;
+			packageProductDependencies = (
+			);
+			productName = DisplayCarsTests;
+			productReference = 099916912E6B5B6D00718415 /* DisplayCarsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		0999169A2E6B5B6E00718415 /* DisplayCarsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 099916AC2E6B5B6E00718415 /* Build configuration list for PBXNativeTarget "DisplayCarsUITests" */;
+			buildPhases = (
+				099916972E6B5B6E00718415 /* Sources */,
+				099916982E6B5B6E00718415 /* Frameworks */,
+				099916992E6B5B6E00718415 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0999169D2E6B5B6E00718415 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				0999169E2E6B5B6E00718415 /* DisplayCarsUITests */,
+			);
+			name = DisplayCarsUITests;
+			packageProductDependencies = (
+			);
+			productName = DisplayCarsUITests;
+			productReference = 0999169B2E6B5B6E00718415 /* DisplayCarsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		099916732E6B5B6A00718415 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					0999167A2E6B5B6A00718415 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					099916902E6B5B6D00718415 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 0999167A2E6B5B6A00718415;
+					};
+					0999169A2E6B5B6E00718415 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 0999167A2E6B5B6A00718415;
+					};
+				};
+			};
+			buildConfigurationList = 099916762E6B5B6A00718415 /* Build configuration list for PBXProject "DisplayCars" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 099916722E6B5B6900718415;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0999167C2E6B5B6A00718415 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0999167A2E6B5B6A00718415 /* DisplayCars */,
+				099916902E6B5B6D00718415 /* DisplayCarsTests */,
+				0999169A2E6B5B6E00718415 /* DisplayCarsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		099916792E6B5B6A00718415 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0999168F2E6B5B6D00718415 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		099916992E6B5B6E00718415 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		099916772E6B5B6A00718415 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0999168D2E6B5B6D00718415 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		099916972E6B5B6E00718415 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		099916932E6B5B6D00718415 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0999167A2E6B5B6A00718415 /* DisplayCars */;
+			targetProxy = 099916922E6B5B6D00718415 /* PBXContainerItemProxy */;
+		};
+		0999169D2E6B5B6E00718415 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0999167A2E6B5B6A00718415 /* DisplayCars */;
+			targetProxy = 0999169C2E6B5B6E00718415 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		099916A52E6B5B6E00718415 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VS54H3MNP6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DisplayCars/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pragmaticprogramming.DisplayCars;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		099916A62E6B5B6E00718415 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VS54H3MNP6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DisplayCars/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pragmaticprogramming.DisplayCars;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		099916A72E6B5B6E00718415 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = VS54H3MNP6;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		099916A82E6B5B6E00718415 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = VS54H3MNP6;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		099916AA2E6B5B6E00718415 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VS54H3MNP6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pragmaticprogramming.DisplayCarsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DisplayCars.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DisplayCars";
+			};
+			name = Debug;
+		};
+		099916AB2E6B5B6E00718415 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VS54H3MNP6;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pragmaticprogramming.DisplayCarsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DisplayCars.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DisplayCars";
+			};
+			name = Release;
+		};
+		099916AD2E6B5B6E00718415 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VS54H3MNP6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pragmaticprogramming.DisplayCarsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DisplayCars;
+			};
+			name = Debug;
+		};
+		099916AE2E6B5B6E00718415 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VS54H3MNP6;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pragmaticprogramming.DisplayCarsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DisplayCars;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		099916762E6B5B6A00718415 /* Build configuration list for PBXProject "DisplayCars" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				099916A72E6B5B6E00718415 /* Debug */,
+				099916A82E6B5B6E00718415 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		099916A42E6B5B6E00718415 /* Build configuration list for PBXNativeTarget "DisplayCars" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				099916A52E6B5B6E00718415 /* Debug */,
+				099916A62E6B5B6E00718415 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		099916A92E6B5B6E00718415 /* Build configuration list for PBXNativeTarget "DisplayCarsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				099916AA2E6B5B6E00718415 /* Debug */,
+				099916AB2E6B5B6E00718415 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		099916AC2E6B5B6E00718415 /* Build configuration list for PBXNativeTarget "DisplayCarsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				099916AD2E6B5B6E00718415 /* Debug */,
+				099916AE2E6B5B6E00718415 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 099916732E6B5B6A00718415 /* Project object */;
+}
